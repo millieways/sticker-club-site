@@ -1,0 +1,64 @@
+@font-face{font-family:Nunito;src:url("assets/Nunito.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+:root{color-scheme:light;--paper:#fff9f5;--ink:#513d61;--lavender:#dcd0fa;--rose:#f8c8dc;--blue:#c7e8f5;--butter:#fff0b5;--line:#e5d8e7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:600 1rem/1.6 Nunito,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+img{display:block;max-width:100%;object-fit:contain}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:900;line-height:1.12}
+h2{font-size:clamp(1.6rem,3.1vw,2.5rem);letter-spacing:-.035em}
+h3{font-size:1.28rem}
+p{max-width:65ch}
+.shell{width:min(1152px,calc(100% - 3rem));margin-inline:auto}
+.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-180%);background:var(--paper);padding:.65rem 1rem;z-index:1}
+.skip:focus{transform:none}
+.header,.footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.header{padding-block:1.25rem}
+.brand{display:flex;align-items:center;gap:.5rem;font-size:1.3rem;font-weight:950;text-decoration:none}
+.header nav{display:flex;flex-wrap:wrap;gap:.4rem}
+.header nav a{padding:.53rem .85rem;border-radius:999px;text-decoration:none;font-weight:800}
+.header nav a:hover,.header nav a[aria-current]{background:var(--lavender)}
+.hero{display:grid;grid-template-columns:1.24fr 1fr;align-items:center;gap:1rem;padding:clamp(1.6rem,4.8vw,4.8rem);background:var(--lavender);border-radius:32px}
+.hero h1{font-size:clamp(3.15rem,8vw,7.4rem);letter-spacing:-.075em;line-height:.94}
+.tagline{font-size:clamp(1.3rem,3vw,2.15rem);font-weight:900;line-height:1.2;margin-top:1rem;letter-spacing:-.025em}
+.intro{margin-top:1rem;font-size:clamp(1rem,1.5vw,1.2rem);max-width:43ch}
+.promise{margin-top:1.12rem;font-weight:900}
+.hero-art{position:relative;isolation:isolate;display:grid;place-items:center;min-width:0}
+.hero-art::before{content:"";position:absolute;z-index:-1;width:82%;aspect-ratio:1;border-radius:50%;background:var(--rose)}
+.hero-art img{width:100%;height:auto;max-width:400px}
+.twinkle{position:absolute;font-size:clamp(1.5rem,4vw,3.5rem);line-height:1}
+.one{top:11%;right:4%;color:var(--ink)}
+.two{bottom:12%;left:5%;color:var(--ink)}
+.daily{padding-block:clamp(2.4rem,5vw,4.6rem);text-align:center}
+.daily>p{margin:.8rem auto 1.5rem}
+.reflections{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+.reflections article{padding:1.15rem 1.35rem;border-radius:12px;text-align:left}
+.reflections p,.collection p{margin-top:.5rem}
+.food{background:var(--rose)}.movement{background:var(--butter)}.mood{background:var(--blue)}
+.collection{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1.6rem;padding:clamp(1.3rem,4vw,2.8rem);border:1px solid var(--line);border-radius:24px}
+.sticker-shelf{display:flex;justify-content:center;align-items:center}
+.sticker-shelf img{width:30%;height:auto}
+.sticker-shelf img:first-child{transform:rotate(-10deg)}
+.sticker-shelf img:last-child{transform:rotate(9deg)}
+.document{max-width:780px;margin-inline:auto;padding:clamp(1.5rem,5vw,4rem);background:white;border:1px solid var(--line);border-radius:24px}
+.document h1{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.045em}
+.document h2{font-size:1.45rem;margin-bottom:.5rem}
+.document p{margin-top:.65rem}
+.document section{margin-top:1.7rem}
+.date{font-weight:850}
+.contact a{display:inline-block;margin-top:.5rem;background:var(--lavender);padding:.75rem 1rem;border-radius:12px;overflow-wrap:anywhere;font-weight:900}
+.faq details{border-bottom:1px solid var(--line);padding:.65rem 0}
+.faq summary{cursor:pointer;font-weight:850;padding:.35rem .25rem}
+.faq p{padding:0 .25rem .5rem}
+.footer{justify-content:flex-start;padding-block:1.8rem;font-size:.9rem}
+@media(max-width:680px){
+ .shell{width:calc(100% - 2rem)}
+ .header{gap:.45rem;padding-block:.75rem}
+ .header nav a{padding:.52rem .66rem}
+ .hero{grid-template-columns:1fr;gap:.7rem;border-radius:22px}
+ .hero-art{max-width:245px;width:88%;margin-inline:auto}
+ .reflections,.collection{grid-template-columns:1fr}
+ .collection{gap:.85rem}
+ .sticker-shelf{max-width:295px;margin-inline:auto}
+}
